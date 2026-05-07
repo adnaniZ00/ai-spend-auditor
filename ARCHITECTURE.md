@@ -1,0 +1,4 @@
+### Language Choice: JavaScript over TypeScript
+While TypeScript is the industry standard for type safety, I consciously chose plain JavaScript for this 7-day sprint. My reasoning is entirely product-driven:
+1. **Speed to Market:** Given the strict 7-day deadline and the heavy emphasis on GTM, Economics, and user interviews, I needed to optimize for development velocity. I am highly proficient in JavaScript, allowing me to build the core logic and iterate quickly without fighting compiler errors.
+2. **Scope of the MVP:** The data structures for this specific tool (capturing leads and basic math for ~8 tools) are relatively flat and well-contained. The overhead of defining strict interfaces did not provide enough ROI compared to shipping the actual product features.
